@@ -8,11 +8,7 @@ ShotSwipe does not pick photos for you. Every decision is yours.
 
 ## Install
 
-<!-- DOWNLOAD: with the first release, remove the next line and link step 1 to
-https://github.com/kengkrup/ShotSwipe/releases/latest/download/ShotSwipe-setup.exe -->
-**The first version is not out yet.** It will appear under [Releases](https://github.com/kengkrup/ShotSwipe/releases).
-
-1. Download `ShotSwipe-setup.exe`.
+1. [Download ShotSwipe-setup.exe](https://github.com/kengkrup/ShotSwipe/releases/latest/download/ShotSwipe-setup.exe).
 2. Open it and follow the steps. You do not need administrator rights.
 3. If Windows shows **Windows protected your PC**, choose **More info**, then **Run anyway**. It appears because the installer is not code-signed yet.
 
