@@ -18,7 +18,7 @@ You need Windows 10 or 11, 64-bit, and about 80 MB of space.
 
 1. Choose a folder of photos, or drop one on the window.
 2. Swipe with the mouse, click the buttons, or use the keyboard.
-3. Press **Copy kept photos** to copy them to a new folder.
+3. When you are done, give the new folder a name, choose where it goes, and press **Copy kept photos**.
 
 The first time, a short lesson shows how to swipe. **How to use** opens it again.
 
@@ -35,7 +35,7 @@ Rejected photos disappear from the list so you only see what is left. Use **Kept
 
 ## Split by person
 
-At events you often need the photos of one person. Press **Split by person**, let ShotSwipe find the faces, and choose somebody. You then see and cull only their photos, and **Copy kept photos** copies the ones you keep to a folder of their own, such as `<folder>_person-3` or `<folder>_Ann` once you add a name.
+At events you often need the photos of one person. Press **Split by person**, let ShotSwipe find the faces, and choose somebody. You then see and cull only their photos, and **Copy kept photos** copies the ones you keep to a folder of their own, such as `<folder>_person-3` or `<folder>_Ann` once you add a name. You can also type another folder name before copying.
 
 To deliver to a whole family at once, press **Make a group**, choose everyone who belongs together, and give the group a name. Every photo that shows at least one of them, alone, in pairs or all together, then goes to a single folder such as `<folder>_Ann's family`, each photo once.
 
@@ -64,7 +64,7 @@ The interface is available in Thai and English.
 ## What happens to your files
 
 - The source folder is only read. Nothing in it is moved, renamed, edited or deleted.
-- Kept photos are copied to `<folder>_selected` next to the source, or to a place you choose. Photos of one person or group go to a separate folder beside it. Each copy is compared with its original byte for byte.
+- Kept photos are copied to `<folder>_selected` next to the source, or to a folder name and place you choose. Photos of one person or group go to a separate folder beside it, with a name you can also change. ShotSwipe refuses a folder that another person, group or the whole set is using, so their photos do not mix. Each copy is compared with its original byte for byte.
 - Rejected photos stay where they are. They are just not copied.
 - A RAW file, its JPEG and its XMP sidecar with the same name count as one photo and are copied together.
 - If you change your mind and copy again, copies of photos you no longer keep are removed from the output folder. Copies you have edited, and files ShotSwipe did not put there, are left alone.
